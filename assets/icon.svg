@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+  <defs>
+    <radialGradient id="glow" cx="0.5" cy="0.45" r="0.5">
+      <stop offset="0" stop-color="#00E0C6" stop-opacity="0.22"/>
+      <stop offset="1" stop-color="#00E0C6" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect x="4" y="4" width="248" height="248" rx="58" fill="#000000" stroke="#1E1E1E" stroke-width="2"/>
+  <circle cx="128" cy="124" r="104" fill="url(#glow)"/>
+  <!-- skeleton -->
+  <g fill="none" stroke="#00E0C6" stroke-width="9" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M128 82 L128 148"/>
+    <path d="M90 96 L166 96"/>
+    <path d="M90 96 L64 124 L44 104"/>
+    <path d="M166 96 L192 124 L212 104"/>
+    <path d="M128 148 L106 154 L98 188 L90 220"/>
+    <path d="M128 148 L150 154 L158 188 L166 220"/>
+  </g>
+  <!-- VR headset -->
+  <rect x="103" y="44" width="50" height="30" rx="12" fill="#00E0C6"/>
+  <rect x="111" y="53" width="34" height="11" rx="5.5" fill="#003D36"/>
+  <!-- full-body trackers -->
+  <g fill="#000000" stroke="#FF40A0" stroke-width="6">
+    <circle cx="128" cy="148" r="9"/>
+    <circle cx="90" cy="220" r="9"/>
+    <circle cx="166" cy="220" r="9"/>
+    <circle cx="98" cy="188" r="7"/>
+    <circle cx="158" cy="188" r="7"/>
+    <circle cx="64" cy="124" r="7"/>
+    <circle cx="192" cy="124" r="7"/>
+    <circle cx="128" cy="112" r="7"/>
+  </g>
+  <g fill="#FFFFFF">
+    <circle cx="44" cy="104" r="7"/>
+    <circle cx="212" cy="104" r="7"/>
+  </g>
+</svg>
